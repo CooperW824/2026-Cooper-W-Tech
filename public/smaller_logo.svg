@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="100mm"
+   height="100mm"
+   viewBox="0 0 100 100"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="CooperWernerLogo2026.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   inkscape:export-filename="CooperWernerLogo2026Blue.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="2"
+     inkscape:cx="178"
+     inkscape:cy="199.25"
+     inkscape:window-width="2048"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showgrid="false" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       id="path5"
+       style="fill:#82aef8;fill-opacity:1;stroke:#ffffff;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="m 32.99114,20.00005 -8.540269,3.93e-4 16.326333,59.999607 h 7.772681 L 56.950704,47.907341 65.85268,80.00005 h 7.827765 l 15.770425,-60 -8.49973,3.93e-4 -11.404587,43.906898 -9.829059,-31.80011 H 54.2091 l -9.611386,31.80011 z"
+       sodipodi:nodetypes="cccccccccccccc" />
+    <path
+       id="path12"
+       style="fill:#82aef8;fill-opacity:1;stroke:#ffffff;stroke-width:0"
+       d="M 50.000049,0 A 50,50 0 0 0 0,50.000054 50,50 0 0 0 50.000049,100.0001 50,50 0 0 0 80.454521,89.65448 l -6.072498,-6.0725 A 41.5,41.5 0 0 1 50.000049,91.49985 41.5,41.5 0 0 1 8.500256,50.000054 41.5,41.5 0 0 1 50.000049,8.49974 41.5,41.5 0 0 1 74.38254,16.41761 l 6.072497,-6.0725 A 50,50 0 0 0 50.000049,0 Z" />
+  </g>
+</svg>

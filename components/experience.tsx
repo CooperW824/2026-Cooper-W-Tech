@@ -14,7 +14,7 @@ const EXPERIENCE: ExperienceEntry[] = [
     role: "Metrology Software Engineering Intern",
     dates: "May 2026 - July 2026",
     summary:
-      "This summer I was responsible for managing the bring up of a new to the team laser spectrum analyzer (LSA) for an advanced metrology development program with stringent requirements for precision and accuracy.",
+      "This summer I was responsible for managing the setup of a new laser spectrum analyzer (LSA) for an advanced metrology development program with stringent requirements for precision and accuracy.",
     bullets: [
       "Integrated the LSA into Corning's metrology software suite using Python and C++.",
       "Assembled an optical setup to test and characterize the behavior of the LSA, improving the accuracy of the LSA's wavelength and linewidth measurements by 20%.",
@@ -22,7 +22,7 @@ const EXPERIENCE: ExperienceEntry[] = [
       "Produced a 25-page research report containing all of the information I gathered about the LSA and presented it to the entire Advanced Optics Surface Finishing Development group.",
     ],
     lessonsLearned:
-      "How to apply statistics and data analysis to identify, isolate, and eliminate sources of error in not only the equipment being tested, but also the test setup itself.",
+      "How to apply statistics and data analysis to identify, isolate, and eliminate sources of error in both the equipment being tested and the test setup itself.",
   },
   {
     company: "Small Business Client",
@@ -63,7 +63,7 @@ const EXPERIENCE: ExperienceEntry[] = [
     bullets: [
       "Utilized Python to create an automated testing framework for an internal lung nodule segmentation software.",
       "Utilized C++ and ITK to develop image processing filters that improved lung nodule segmentation by 15%.",
-      "Demonstrated a federated-machine learning framework built on top of the Flower framework for training machine learning models across multiple servers.",
+      "Demonstrated a federated-machine learning system built on top of the Flower framework for training machine learning models across multiple servers.",
     ],
     lessonsLearned:
       "Writing software for medicine requires a strong attention to detail. When you remove that attention to detail, big problems can arise very quickly.",

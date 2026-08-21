@@ -72,7 +72,7 @@ export default function Contact() {
       </h2>
 
       <p className="mt-4 max-w-2xl text-center text-lg text-muted-foreground">
-        Interested in working together, or just want to talk hardware? I&rsquo;m
+        Interested in working together? Just want to talk hardware? I&rsquo;m
         always happy to connect.
       </p>
 

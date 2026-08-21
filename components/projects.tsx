@@ -26,7 +26,7 @@ const PROJECTS: Project[] = [
     image: "/projects/project_aurora.png",
     imageAlt: "Project Aurora Prototype Board Schematic",
     description:
-      "Project Aurora is a custom smartwatch that I designed from scratch. The watch face is a printed circuit board with a ring of 12 RGB LEDs, two buttons, and the electronics that run the watch. The time is displayed using the ring of LEDs, with red for the hour hand, green for the minute hand, and blue for the second hand. Aside from just keeping time, Aurora is a compass, a thermometer, a step counter, and a flashlight, all on your wrist.",
+      "Project Aurora is a custom smartwatch that I designed from scratch. The watch face is a printed circuit board with a ring of 12 RGB LEDs and two buttons. The time is displayed using the ring of LEDs, with red for the hour hand, green for the minute hand, and blue for the second hand. Aside from just keeping time, Aurora is a compass, a thermometer, a step counter, and a flashlight, all on your wrist.",
     bullets: [
       "Architected a low-power PCB design, constraining total power draw to <2.5 mW through component-level power analysis.",
       "Engineered safe lithium-ion battery charging circuitry handling tight space and thermal constraints utilizing the BQ25185 linear battery charger from Texas Instruments.",
@@ -73,7 +73,7 @@ const PROJECTS: Project[] = [
     image: "/projects/mpi_cuda.png",
     imageAlt: "LU decomposition scaling performance plots",
     description:
-      "This project was a paper that my friend Xenia Khusid and I wrote for our final project in CSCI-4320 Parallel Computing and Programming. We wrote four different methods for performing LU decomposition on dense random matrices. We ran each implementation on RPI's AiMOS supercomputer, performing a study analyzing the scaling performance of each implementation. We found that for matrices that could fit on a single GPU, the CUDA only approach was the fastest method.",
+      "This project was a paper that my friend Xenia Khusid and I wrote for our final project in CSCI-4320 Parallel Computing and Programming. We implemented four different methods for performing LU decomposition on dense random matrices. We ran each implementation on RPI's AiMOS supercomputer, performing a study analyzing the scaling performance of each implementation. We found that for matrices that could fit on a single GPU, the CUDA only approach was the fastest method.",
     bullets: [
       "Implemented MPI-only and MPI+CUDA implementations for computing LU decomposition.",
       "Utilized GDB to find memory corruption bugs and race conditions in our implementations.",

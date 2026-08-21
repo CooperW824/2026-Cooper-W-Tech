@@ -43,6 +43,7 @@ export default function About() {
                 <p>Rensselaer Polytechnic Institute, Anticipated: May 2027</p>
               </div>
             </li>
+            <hr className="my-2"></hr>
             <li className="list-item">
               <div>
                 <p>B.S. Computer Science, Concentration: Systems & Software</p>

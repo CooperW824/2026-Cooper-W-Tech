@@ -14,7 +14,7 @@ const EXPERIENCE: ExperienceEntry[] = [
     role: "Metrology Software Engineering Intern",
     dates: "May 2026 - July 2026",
     summary:
-      "This summer I was responsible for managing the setup of a new laser spectrum analyzer (LSA) for an advanced metrology development program with stringent requirements for precision and accuracy.",
+      "This summer I was responsible for setting up and characterizing a new laser spectrum analyzer (LSA) for an advanced metrology development program with stringent requirements for precision and accuracy.",
     bullets: [
       "Integrated the LSA into Corning's metrology software suite using Python and C++.",
       "Assembled an optical setup to test and characterize the behavior of the LSA, improving the accuracy of the LSA's wavelength and linewidth measurements by 20%.",
@@ -29,13 +29,13 @@ const EXPERIENCE: ExperienceEntry[] = [
     role: "Freelance Hardware Design Engineer",
     dates: "Nov. 2025 - May 2026",
     summary:
-      "I was responsible for the printed circuit board (PCB) design on some of their prototypes for a new product line. I used KiCAD to design multiple four-layer PCBs utilizing STM32H7 microcontrollers, professional-grade audio analog-to-digital converters (ADCs) and 100BASE-T Ethernet connectivity with Power Over Ethernet (PoE) support.",
+      "I was responsible for the printed circuit board (PCB) design for some prototypes for a new product line. I used KiCAD to design multiple four-layer PCBs utilizing STM32H7 microcontrollers, professional-grade audio analog-to-digital converters (ADCs) and 100BASE-T Ethernet connectivity with Power Over Ethernet (PoE) support.",
     bullets: [
       "Controlled trace impedances to meet 50Ω single-ended / 100Ω differential requirements for Ethernet.",
-      "Routed the analog audio traces to avoid noise from power supplies and the environment.",
-      "Designed DC-DC converter circuitry to convert the 48V PoE voltage to the 5V and 3.3V levels required by the audio amplifiers and microcontroller achieving 90%+ efficiency.",
+      "Routed the analog audio traces to avoid electrical noise from power supplies and the environment.",
+      "Designed DC-DC converter circuitry to convert the 48V PoE voltage to the 5V and 3.3V levels required by the audio amplifiers and microcontroller achieving 90+% efficiency.",
       "Utilized LTSpice to simulate the audio amplification and filtering circuitry adding 6dB of headroom for the ADCs.",
-      "Assisted in the board bring-up and with troubleshooting minor signal integrity issues.",
+      "Assisted in the board bring-up and troubleshooted minor signal integrity issues.",
     ],
     lessonsLearned:
       "The typical application section on a datasheet is a typical application, but that's not necessarily your application. Datasheets have lots of information to help you but it can only help you if you read it rather than make assumptions based on the typical application.",
@@ -48,7 +48,7 @@ const EXPERIENCE: ExperienceEntry[] = [
       "I worked on a number of smaller tasks for a couple different development projects relating to the interferometers used in measuring optics during fabrication.",
     bullets: [
       "Created a tool to perform automated repeatability and reproducibility tests on interferometers, improving measurement precision by 5%.",
-      "Profiled existing metrology software to identify hotspots and optimize the performance of image processing algorithms used in measuring optics, reducing the time required to measure an optic by 50%.",
+      "Profiled existing metrology software to identify hotspots and optimize the performance of image processing algorithms, reducing the time required to measure an optic by 50%.",
       "Implemented a PID controller to improve the alignment of the mirrors in an interferometer, improving interferometer accuracy by 10%.",
     ],
     lessonsLearned:

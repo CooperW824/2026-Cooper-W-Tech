@@ -30,7 +30,7 @@ const NAV_LINKS: NavLink[] = [
   { label: "Contact Me", href: "#contact" },
   {
     label: "Resume",
-    href: "https://YOUR_S3_BUCKET_URL/resume.pdf", // TODO: swap in real S3 URL
+    href: "https://cooperw-downloads.s3.us-east-2.amazonaws.com/cooperw.tech/CooperWernerResume2026.pdf",
     external: true,
   },
   {
@@ -54,7 +54,11 @@ export function Header() {
     >
       <div className="flex h-16 items-center justify-between px-4">
         {/* Logo — resolves to top of page */}
-        <Link href="#top" className="flex items-center lg:translate-y-1" aria-label="Home">
+        <Link
+          href="#top"
+          className="flex items-center lg:translate-y-1"
+          aria-label="Home"
+        >
           <Image
             src="/large_logo.svg"
             alt="Logo"
@@ -82,7 +86,7 @@ export function Header() {
                   href={link.href}
                   target={link.external ? "_blank" : undefined}
                   rel={link.external ? "noopener noreferrer" : undefined}
-                  className="px-3 py-2 text font-medium transition-colors hover:text-primary"
+                  className="text px-3 py-2 font-medium transition-colors hover:text-primary"
                 >
                   {link.label}
                 </Link>
@@ -93,7 +97,7 @@ export function Header() {
 
         {/* Mobile nav trigger */}
         <Sheet>
-          <SheetTrigger  className="md:hidden">
+          <SheetTrigger className="md:hidden">
             <Menu className="h-8 w-8" />
           </SheetTrigger>
           <SheetContent side="right" className="w-72">

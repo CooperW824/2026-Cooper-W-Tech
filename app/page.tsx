@@ -1,6 +1,9 @@
 import About from "@/components/about"
+import Contact from "@/components/contact"
+import Experience from "@/components/experience"
 import { Hero } from "@/components/hero"
-import { Button } from "@/components/ui/button"
+import Projects from "@/components/projects"
+import HorizontalSeperator from "@/components/seperators"
 
 export default function Page() {
   return (
@@ -8,6 +11,12 @@ export default function Page() {
       <div className="h-16"></div>
       <Hero />
       <About />
+      <HorizontalSeperator classname="w-9/12" /> 
+      <Experience />
+      <HorizontalSeperator classname="w-9/12" />
+      <Projects />
+      <HorizontalSeperator classname="w-9/12" />
+      <Contact />
     </div>
   )
 }

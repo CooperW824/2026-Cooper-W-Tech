@@ -1,4 +1,5 @@
 import Image from "next/image"
+import HorizontalSeperator from "./seperators"
 
 export function Hero() {
   return (
@@ -38,22 +39,22 @@ export function Hero() {
             COOPER WERNER
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white/90 sm:text-xl md:text-2xl">
-            I am a Hardware Engineer, Software Engineer, and lifelong learner with a strong work
-            ethic, an unyielding attention to detail, and a passion for
-            designing the next generation of computing technology.
+            I am a Hardware Engineer, Software Engineer, and lifelong learner
+            with a strong work ethic, an unyielding attention to detail, and a
+            passion for designing the next generation of computing technology.
           </p>
         </div>
       </section>
-      <div className="container mt-8 px-2">
+      <div className="container mt-8 px-4">
         <p className="text-3xl">
           I've worked across the full stack, from PCB design and embedded
           firmware to userspace applications.
         </p>
-        <p className="text-3xl mt-6">
+        <p className="mt-6 text-3xl">
           I'm currently looking for roles in integrated circuit design, PCB
           design, or embedded systems engineering.
         </p>
-        <div className="mt-4 h-2 w-3/4 bg-accent"></div>
+        <HorizontalSeperator classname="" />
       </div>
     </div>
   )

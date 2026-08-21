@@ -5,7 +5,7 @@ export function Hero() {
   return (
     <div className="flex  w-full flex-col items-center" id="top">
       <section
-        className="relative flex h-[66dvh] w-full items-center justify-center overflow-hidden"
+        className="relative flex h-[66lvh] w-full items-center justify-center overflow-hidden"
       >
         {/* Background image */}
         <Image

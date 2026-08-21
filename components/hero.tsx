@@ -3,10 +3,9 @@ import HorizontalSeperator from "./seperators"
 
 export function Hero() {
   return (
-    <div className="flex h-screen w-full flex-col items-center" id="top">
+    <div className="flex  w-full flex-col items-center" id="top">
       <section
-        id="top"
-        className="relative flex h-8/12 w-full items-center justify-center overflow-hidden"
+        className="relative flex h-[66dvh] w-full items-center justify-center overflow-hidden"
       >
         {/* Background image */}
         <Image

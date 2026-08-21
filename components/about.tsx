@@ -2,7 +2,7 @@ import Image from "next/image"
 
 export default function About() {
   return (
-    <section id="about" className="container flex  2xl:-translate-y-28 flex-col items-center" >
+    <section id="about" className="container flex flex-col items-center mt-8" >
       <h2  className="text-4xl font-bold md:text-6xl lg:text-8xl">
         About Me
       </h2>

@@ -66,7 +66,7 @@ export default function About() {
             </li>
 
             <li>
-              IEEE - Graduate Student Member (May 2026 - Present)
+              IEEE - Graduate Student Member (Jan 2025 - Present)
               <ul className="ml-6 list-outside list-[circle]">
                 <li>
                   Presented information on computer architecture and Linux

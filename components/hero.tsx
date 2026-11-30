@@ -50,8 +50,7 @@ export function Hero() {
           firmware to userspace applications.
         </p>
         <p className="mt-6 text-3xl">
-          I'm currently looking for roles in integrated circuit design, PCB
-          design, or embedded systems engineering.
+          I'll be joining Keysight as an Embedded Systems Engineer, starting July 2027. I'll be working on embedded systems in the next generation of test & measurement equipment.
         </p>
         <HorizontalSeperator classname="" />
       </div>
